@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Keina Conversations Synthesis</title>
+  <style>
+    :root {
+      --bg: #0f172a; --card: #1e293b; --text: #f1f5f9;
+      --muted: #94a3b8; --accent: #38bdf8; --border: #334155;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg); color: var(--text); margin: 0; padding: 1.5rem;
+      line-height: 1.6;
+    }
+    .container { max-width: 860px; margin: 0 auto; }
+    header { margin-bottom: 1.75rem; border-bottom: 1px solid var(--border); padding-bottom: 1rem; }
+    h1 { margin: 0 0 0.25rem; font-size: 1.8rem; color: var(--accent); }
+    .updated { color: var(--muted); font-size: 0.9rem; }
+    .synthesis {
+      background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 1.25rem; margin-bottom: 1.5rem;
+    }
+    .synthesis h2 { margin-top: 0; font-size: 1.2rem; }
+    .controls { display: flex; gap: 0.75rem; margin-bottom: 1.25rem; flex-wrap: wrap; }
+    select, input {
+      background: var(--card); color: var(--text); border: 1px solid var(--border);
+      border-radius: 8px; padding: 0.5rem 0.75rem; font-size: 0.95rem;
+    }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 1.25rem; margin-bottom: 1rem;
+    }
+    .card-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; }
+    .card h3 { margin: 0; font-size: 1.1rem; }
+    .time { color: var(--muted); font-weight: normal; font-size: 0.95rem; }
+    .meta { color: var(--muted); font-size: 0.85rem; }
+    .month-badge {
+      background: #0ea5e922; color: var(--accent); border: 1px solid #38bdf844;
+      border-radius: 999px; padding: 0.2rem 0.65rem; font-size: 0.8rem; white-space: nowrap;
+    }
+    .tags { display: flex; gap: 0.4rem; flex-wrap: wrap; margin: 0.75rem 0; }
+    .tag {
+      background: #334155; color: #e2e8f0; border-radius: 6px;
+      padding: 0.15rem 0.5rem; font-size: 0.8rem;
+    }
+    details { margin-top: 0.75rem; }
+    summary { cursor: pointer; color: var(--accent); font-weight: 500; }
+    .transcript {
+      margin-top: 0.75rem; padding: 0.75rem; background: #0f172a;
+      border-radius: 8px; font-size: 0.92rem; color: #cbd5e1;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Keina Conversations Synthesis</h1>
+      <div class="updated">Last updated: 2026-12-08 23:58 HST &middot; 2 recording(s)</div>
+    </header>
+
+    <section class="synthesis">
+      <h2>Overall Synthesis</h2>
+      <p>This archive synthesizes recorded phone conversations with Keina, organized chronologically by month. The initial test entries capture brief check-ins and follow-ups regarding recent appointments and missed calls.</p>
+      <ul><li>Regular personal check-ins and missed-call follow-ups</li><li>Updates on weekly sign-ins and scheduling</li></ul>
+    </section>
+
+    <div class="controls">
+      <select id="monthFilter">
+        <option value="all">All Months (2)</option>
+        <option value="2026-12">2026-12</option>
+      </select>
+      <input id="searchInput" type="search" placeholder="Search transcripts & summaries..." />
+    </div>
+
+    <main id="cards">
+      
+        <article class="card" data-month="2026-12">
+          <div class="card-header">
+            <div>
+              <h3>2026-12-08 <span class="time">17:33:36</span></h3>
+              <span class="meta">Participant: Keina &middot; Direction: in</span>
+            </div>
+            <span class="month-badge">2026-12</span>
+          </div>
+          <p class="summary">Short incoming callback from Keina after missing an earlier call. After apologizing for getting used to answering on the device, she asks whether her intuition about something was correct or if it was something else.</p>
+          <div class="tags"><span class="tag">Missed call follow-up</span><span class="tag">Personal check-in</span></div>
+          <details>
+            <summary>View Transcript</summary>
+            <div class="transcript">- **Speaker 1:** Hello?<br>- **Keina:** Sorry, I need to get used to pressing this thing.<br>- **Speaker 1:** *(chuckles)*<br>- **Keina:** I didn&#x27;t see that you called like a little bit ago. Was my intuition correct or was it something else?<br>- **Speaker 1:** What do you mean?</div>
+          </details>
+        </article>
+        
+        <article class="card" data-month="2026-12">
+          <div class="card-header">
+            <div>
+              <h3>2026-12-07 <span class="time">18:19:44</span></h3>
+              <span class="meta">Participant: Keina &middot; Direction: in</span>
+            </div>
+            <span class="month-badge">2026-12</span>
+          </div>
+          <p class="summary">Brief incoming call with Keina immediately after an accidental disconnect while adjusting the phone. The speaker resumes explaining that someone asked if they had come in and signed in last week, confirming they did, before realizing the other person wasn&#x27;t there.</p>
+          <div class="tags"><span class="tag">Call reconnect</span><span class="tag">Check-in / sign-in update</span></div>
+          <details>
+            <summary>View Transcript</summary>
+            <div class="transcript">- **Speaker 1:** Hello?<br>- **Keina:** Sorry, it did it again while I was trying to adjust it.<br>- **Speaker 1:** It&#x27;s alright. Uh, yeah, so she asked me if I came in last week and I said yeah, I came in last week and I signed in, uh, but then I realized that he&#x27;s not there, so...</div>
+          </details>
+        </article>
+        
+    </main>
+  </div>
+  <script>
+    const monthFilter = document.getElementById('monthFilter');
+    const searchInput = document.getElementById('searchInput');
+    const cards = Array.from(document.querySelectorAll('.card'));
+    function filterCards() {
+      const m = monthFilter.value;
+      const q = searchInput.value.trim().toLowerCase();
+      cards.forEach(c => {
+        const matchMonth = (m === 'all' || c.dataset.month === m);
+        const matchText = (!q || c.textContent.toLowerCase().includes(q));
+        c.style.display = (matchMonth && matchText) ? '' : 'none';
+      });
+    }
+    monthFilter.addEventListener('change', filterCards);
+    searchInput.addEventListener('input', filterCards);
+  </script>
+</body>
+</html>
